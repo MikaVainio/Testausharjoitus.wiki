@@ -27,9 +27,9 @@ Vakiolaajennusten lisäksi käytössä ovat seuraavat:
 # Testaustyökalut
 HTTP-liikenteen testaamiseen käytetään Postman-sovellusta:
 ## Postman 7.31.1
-Asennushakemisto: C:\Users\MikaV\AppData\Local\Postman
+Asennushakemisto: `C:\Users\MikaV\AppData\Local\Postman`
 
-Testausaineistot: C:\Users\MikaV\Postman
+Testausaineistot: `C:\Users\MikaV\Postman`
 
 # Dokumentoinnin apuvälineet
 
