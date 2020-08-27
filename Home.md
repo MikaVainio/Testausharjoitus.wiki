@@ -14,6 +14,10 @@ Testauksessa tarvittavat palvelimet käyttävät osoitesarjaan `192.168.196.0/24
 
 ![Kuvassa näkyy VMWaren verkkoeditorin dialogi-ikkuna](https://github.com/MikaVainio/Testausharjoitus/blob/master/Docs/Pictures/VirtualNetworkEditor.png)
 
+## Käyttöjärjestelmä
+Käyttöjärjestelmänä on Microsoft Windows 10 pro 64 bit käännös 2004. 
+
+
 Verkon IP-osoitteen vaihtamiseen tarvitaan pääkäyttöoikeudet. Painamalla `Change Settings`-painiketta ikkunaan lisätään osa, jossa osoitesarja ja maski voidaan vaihtaa.
 
 ![Kuvassa näkyvät IP-osoite ja verkkopeite](https://github.com/MikaVainio/Testausharjoitus/blob/master/Docs/Pictures/Verkkoasetukset.png)
