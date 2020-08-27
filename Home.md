@@ -12,5 +12,11 @@ Testausympäristö on virtualisoitu Windows 10 työasema. Virtuaalikoneen asetuk
 ## NAT verkon asetukset
 Testauksessa tarvittavat palvelimet käyttävät osoitesarjaan `192.168.196.0/24` kuuluvia osoitteita. NAT-verkon IP-osoite voidaan muuttaa VMWaren `Edit`-valikosta avaamalla `Network Editor`.
 
+![Kuvassa näkyy VMWaren verkkoeditorin dialogi-ikkuna](https://github.com/MikaVainio/Testausharjoitus/blob/master/Docs/Pictures/VirtualNetworkEditor.png)
+
+Verkon IP-osoitteen vaihtamiseen tarvitaan pääkäyttöoikeudet. Painamalla `Change Settings`-painiketta ikkunaan lisätään osa, jossa osoitesarja ja maski voidaan vaihtaa.
+
+![Kuvassa näkyvät IP-osoite ja verkkopeite](https://github.com/MikaVainio/Testausharjoitus/blob/master/Docs/Pictures/Verkkoasetukset.png)
+
 
 
