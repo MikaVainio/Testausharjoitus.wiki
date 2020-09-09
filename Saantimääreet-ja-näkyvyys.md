@@ -9,3 +9,5 @@ Muuttujien ja metodien käyttöä sovelluksen eri osissa säädellään saantim�
 | private | Muuttujaa tai metodia voi käyttää ainoastaa sen lohkon sisällä, jossa se on määritelty |
 | protected | Muuttujaa tai metodia voi käyttää luokan tai sen ominaisuudet perivän luokan sisällä |
 | internal | Muuttujaa tai metodia voi käyttää vain saman assemblyn (exe- tai dll-tiedosto) sisällä |
+| protected internal | Muuttujaa tai metodia voi käyttää samassa assemblyssä tai perivän luokan sisällä |
+| private protected | Muuttujaa tai metodia voi käyttää ainostaan luokan tai perivän luokan sisällä |
