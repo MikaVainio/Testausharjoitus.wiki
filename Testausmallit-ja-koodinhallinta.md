@@ -13,3 +13,10 @@ Sovelluksen luomiseksi ja ohjelmointityön helpottamiseksi on luotu erilaisia ma
 ## V-mallin sovelluskehitys
 
 ![Kuva V-mallista](https://github.com/MikaVainio/Testausharjoitus/blob/master/Docs/Pictures/testaus-V-malli.png)
+
+# Tetaus suunnittelumetodina
+Test Driven Design (TDD) on lähestymistapa, jossa koodia tuotetaan luomalla ensin testitapaukset. Niihin kirjoitetaan koodia kunnes kaikki testit menevät läpi. Lopuksi koodia voidaan tiivistää ja tehostaa. Menetelmää käytetään yleensä automatisoidussa yksikkö- ja integraatiotestauksessa.
+
+![TDD-malli](https://github.com/MikaVainio/Testausharjoitus/blob/master/Docs/Pictures/TDDkaavio.png)
+
+ 
